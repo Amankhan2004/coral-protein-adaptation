@@ -1,0 +1,4 @@
+file,species,uniprot_id,protein,environment_label,aa_A,aa_C,aa_D,aa_E,aa_F,aa_G,aa_H,aa_I,aa_K,aa_L,aa_M,aa_N,aa_P,aa_Q,aa_R,aa_S,aa_T,aa_V,aa_W,aa_Y
+orbicella_C1K2L3.fasta,Orbicella franksi,C1K2L3,HSP70_fragment,Stressed,5.109,2.19,8.759,8.759,8.029,6.569,1.46,4.38,8.029,10.219,0.73,4.38,1.46,2.19,7.299,8.029,5.839,5.839,0.0,0.73
+acropora_G8HTB6.fasta,Acropora millepora,G8HTB6,ZP_domain,Stable,7.246,2.415,6.522,6.763,5.072,4.348,1.208,2.657,5.314,8.454,2.899,3.382,5.556,2.174,4.348,10.628,9.42,7.729,0.483,3.382
+pocillopora_A0A3M6TBK7.fasta,Pocillopora damicornis,A0A3M6TBK7,Uncharacterized(Stressor),Stressed,6.229,0.34,7.928,14.609,4.304,3.624,1.133,4.53,11.665,8.834,2.492,3.058,2.945,2.265,4.417,7.135,5.21,5.323,0.906,3.058

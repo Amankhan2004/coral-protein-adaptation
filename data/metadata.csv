@@ -1,0 +1,4 @@
+file,species,uniprot_id,protein,environment_label
+orbicella_C1K2L3.fasta,Orbicella franksi,C1K2L3,HSP70_fragment,Stressed
+acropora_G8HTB6.fasta,Acropora millepora,G8HTB6,ZP_domain,Stable
+pocillopora_A0A3M6TBK7.fasta,Pocillopora damicornis,A0A3M6TBK7,Uncharacterized(Stressor),Stressed

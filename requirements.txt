@@ -1,0 +1,14 @@
+# Required Python packages for Coral Protein Adaptation Analysis
+# Install with: pip install -r requirements.txt
+
+# Core data manipulation and analysis
+pandas>=1.3.0
+
+# Biological sequence processing
+biopython>=1.79
+
+# Scientific plotting and visualization
+matplotlib>=3.5.0
+
+# Note: These packages are available in Anaconda Python distribution
+# If using Anaconda, you may already have these installed
